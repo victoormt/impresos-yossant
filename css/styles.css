@@ -609,7 +609,7 @@ svg { flex-shrink: 0; }
   font-size: .925rem;
 }
 .footer-grid { display: grid; gap: 40px; grid-template-columns: 1fr; padding-bottom: 48px; border-bottom: 1px solid rgba(255,255,255,.12); }
-@media (min-width: 760px) { .footer-grid { grid-template-columns: 1.6fr 1fr 1fr; } }
+@media (min-width: 760px) { .footer-grid { grid-template-columns: 1.6fr 1fr 1.2fr 1fr; } }
 .footer img { height: 40px; width: auto; margin-bottom: 1.25rem; }
 .footer h3 { font-family: 'Inter', sans-serif; font-size: .8125rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--green); margin-bottom: 1rem; }
 .footer ul { list-style: none; display: grid; gap: .6rem; }
