@@ -1,9 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.impresosyossant.com/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-11</lastmod>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/escala-maquinaria-v2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/hero-impresos-yossant-2k.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/prod-bolsas-papel.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/prod-cajas-ecommerce-v2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/prod-cajas-reposteria-v2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/prod-etiquetas-menus-v2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/prod-libretas-calendarios.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/prod-papeleria-corporativa-v2.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.impresosyossant.com/assets/img/prod-promocionales-pop.webp</image:loc></image:image>
   </url>
 </urlset>

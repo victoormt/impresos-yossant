@@ -5,7 +5,7 @@
  * formularios y eventos hacia WhatsApp/Telegram.
  */
 
-const WHATSAPP_NUMBER = '525532048858';
+const WHATSAPP_NUMBER = '525512258967';
 
 const CATALOG_PRODUCTS = [
   {
